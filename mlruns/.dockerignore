@@ -1,0 +1,18 @@
+# .dockerignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.csv
+*.json
+.venv/
+venv/
+data/
+mlruns/
+.dvc/
+.git/
+.gitignore
+Dockerfile

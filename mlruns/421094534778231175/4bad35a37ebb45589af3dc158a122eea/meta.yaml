@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/421094534778231175/4bad35a37ebb45589af3dc158a122eea/artifacts
+end_time: 1756963963362
+entry_point_name: ''
+experiment_id: '421094534778231175'
+lifecycle_stage: active
+run_id: 4bad35a37ebb45589af3dc158a122eea
+run_name: worried-dog-47
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756963958274
+status: 3
+tags: []
+user_id: patel

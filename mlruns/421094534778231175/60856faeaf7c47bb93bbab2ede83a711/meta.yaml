@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/421094534778231175/60856faeaf7c47bb93bbab2ede83a711/artifacts
+end_time: 1756963283847
+entry_point_name: ''
+experiment_id: '421094534778231175'
+lifecycle_stage: active
+run_id: 60856faeaf7c47bb93bbab2ede83a711
+run_name: intrigued-hawk-258
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756963278589
+status: 3
+tags: []
+user_id: patel

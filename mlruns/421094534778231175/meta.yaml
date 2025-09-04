@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/421094534778231175
+creation_time: 1756963278214
+experiment_id: '421094534778231175'
+last_update_time: 1756963278214
+lifecycle_stage: active
+name: house_price_prediction
